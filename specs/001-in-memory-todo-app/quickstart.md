@@ -35,9 +35,8 @@ This guide provides basic instructions to get the In-Memory Python Console Todo 
 The application is a console-based tool. Once setup is complete, you will run it directly from your terminal.
 
 ```bash
-python src/main.py # or a more direct command once entry points are defined
+todo # Or 'python -m in_memory_todo_app' if 'todo' is not directly available in PATH
 ```
-*(Note: The exact command to run the application will be refined during implementation, likely through a command-line entry point defined in `pyproject.toml`)*
 
 ## Basic Usage
 
@@ -45,31 +44,31 @@ The application supports the following core operations:
 
 1.  **Add a new todo task**:
     ```bash
-    # Example: python src/main.py add "Buy groceries"
+    # Example: todo add "Buy groceries"
     ```
     (Expected output: Confirmation message, e.g., "Task 'Buy groceries' added with ID 1.")
 
 2.  **View all existing tasks**:
     ```bash
-    # Example: python src/main.py list
+    # Example: todo list
     ```
     (Expected output: A list of tasks with their IDs, descriptions, and completion status.)
 
 3.  **Update an existing task**:
     ```bash
-    # Example: python src/main.py update 1 "Buy organic groceries"
+    # Example: todo update 1 "Buy organic groceries"
     ```
     (Expected output: Confirmation message, e.g., "Task ID 1 updated to 'Buy organic groceries'.")
 
 4.  **Delete a task**:
     ```bash
-    # Example: python src/main.py delete 1
+    # Example: todo delete 1
     ```
     (Expected output: Confirmation message, e.g., "Task ID 1 deleted.")
 
 5.  **Mark a task as complete**:
     ```bash
-    # Example: python src/main.py complete 1
+    # Example: todo complete 1
     ```
     (Expected output: Confirmation message, e.g., "Task ID 1 marked as complete.")
 
