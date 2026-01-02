@@ -5,10 +5,12 @@ description: "Task list template for feature implementation"
 
 # Tasks: [FEATURE NAME]
 
+**Project Phase**: As per the [Project Constitution](/.specify/memory/constitution.md), this feature belongs to **Phase [I-V]**.
+
 **Input**: Design documents from `/specs/[###-feature-name]/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
-**Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
+**Tests**: Test tasks are non-negotiable and must be written before implementation, per the constitution.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.
 
